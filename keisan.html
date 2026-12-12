@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>借り換えで利息はいくら減る？計算ツール｜カエセル</title>
+<meta name="description" content="借入の合計・今の金利・毎月の返済額を入れるだけで、借り換えやおまとめで利息がいくら減り、完済が何か月早まるかの目安がわかる無料の計算ツールです。">
+<link rel="canonical" href="https://kaeseru-app.github.io/keisan.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="カエセル">
+<meta property="og:title" content="借り換えで利息はいくら減る？計算ツール｜カエセル">
+<meta property="og:description" content="借入の合計・今の金利・毎月の返済額を入れるだけで、借り換えやおまとめで利息がいくら減り、完済が何か月早まるかの目安がわかる無料の計算ツールです。">
+<meta property="og:url" content="https://kaeseru-app.github.io/keisan.html">
+<meta property="og:image" content="https://kaeseru-app.github.io/img/icon-256.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#23924F">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand r" href="index.html"><img src="img/icon-256.png" alt="">カエセル</a>
+<nav class="menu"><a href="karikae.html">借り換えの考え方</a><a href="keisan.html" aria-current="page">利息の計算</a><a href="about.html">運営者情報</a><a class="dl" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site&amp;mt=8">アプリを入れる</a></nav>
+</div></header>
+<section class="ahead"><div class="wrap read">
+<h1 class="r">借り換えで、<br>利息はいくら減る？</h1>
+<div class="lines"><p>今の借入と、借り換えた後の金利を入れてください。</p><p>利息の合計と、完済までの期間を比べられます。</p><p>入れた数字はこの画面の中だけで計算し、どこにも送りません。</p></div>
+</div></section>
+<main class="art"><div class="wrap read">
+<div class="calc">
+<div class="fields">
+<label>借入の合計<span class="inp"><input id="p" inputmode="numeric" value="3,200,000"><span>円</span></span></label>
+<label>毎月の返済額の合計<span class="inp"><input id="m" inputmode="numeric" value="100,000"><span>円</span></span></label>
+<label>今の金利（年）<small>いくつかある場合は、だいたいの平均</small><span class="inp"><input id="r1" inputmode="decimal" value="18"><span>%</span></span></label>
+<label>借り換え後の金利（年）<small id="hint">100万円以上なら、上限は15%</small><span class="inp"><input id="r2" inputmode="decimal" value="15"><span>%</span></span></label>
+</div>
+<div id="out"></div>
+<div class="bars" id="bars"></div>
+</div>
+<div class="muted" style="margin-top:14px"><p>毎月同じ額を返し、金利が変わらない場合の目安です。</p><p>実際の金利は審査で決まり、手数料などで変わることがあります。</p></div>
+<h2 class="r">計算のあとに</h2>
+<div class="lines"><p>利息が減るなら、借り換えやおまとめを考える価値があります。</p><p>申し込む前の注意点は、借り換えの考え方にまとめています。</p></div>
+<p><a class="btn line" href="karikae.html#chui">申し込む前の注意点を読む</a></p>
+<div class="lines" style="margin-top:28px"><p>アプリのカエセルなら、借入ごとの返済日と金額を登録できます。</p><p>利息が少なくなる返し方を、毎月教えてくれます。</p></div>
+<a class="store" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site&amp;mt=8"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.1zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>App Storeで無料</small>ダウンロード</span></a>
+</div></main>
+<script>
+{
+const $=id=>document.getElementById(id);
+const num=s=>Number(String(s).replace(/[^0-9.]/g,''))||0;
+const yen=v=>Math.round(v).toLocaleString('ja-JP')+'円';
+function sim(p,rate,m){const r=rate/100/12;let b=p,i=0,n=0;while(b>0&&n<600){const it=b*r;if(m<=it)return null;i+=it;b=b+it-m;n++;}return {n,i};}
+function months(n){const y=Math.floor(n/12),k=n%12;return (y?y+'年':'')+(k?k+'か月':(y?'':'0か月'));}
+function run(){
+ const p=num($('p').value),m=num($('m').value),r1=num($('r1').value),r2=num($('r2').value);
+ $('hint').textContent=p>=1000000?'100万円以上なら、上限は15%':p>=100000?'10万〜100万円未満なら、上限は18%':'10万円未満なら、上限は20%';
+ const out=$('out'),bars=$('bars');
+ if(!p||!m){out.innerHTML='';bars.innerHTML='';return;}
+ const a=sim(p,r1,m),b=sim(p,r2,m);
+ if(!a){out.innerHTML='<div class="win no"><span>今の金利だと、毎月の返済額が利息より少なく、元本が減りません。返済額を見直すか、無料の窓口に相談してください。</span></div>';bars.innerHTML='';return;}
+ if(!b){out.innerHTML='<div class="win no"><span>借り換え後の金利でも、返済額が利息より少なくなります。</span></div>';bars.innerHTML='';return;}
+ const save=a.i-b.i,faster=a.n-b.n;
+ out.innerHTML=`<div class="res"><div class="c"><small>今のまま</small><b class="r">${yen(a.i)}</b><span>利息の合計・完済まで${months(a.n)}</span></div><div class="c"><small>借り換え後</small><b class="r">${yen(b.i)}</b><span>利息の合計・完済まで${months(b.n)}</span></div></div>`+(save>0?`<div class="win"><small>減る利息</small><b class="r">${yen(save)}</b><span>${faster>0?months(faster)+'早く完済':'完済の時期は同じ'}</span></div>`:`<div class="win no"><span>この条件では、利息は減りません。</span></div>`);
+ const mx=Math.max(a.i,b.i)||1;
+ bars.innerHTML=`<div class="bar"><span>今のまま</span><i style="width:${a.i/mx*100}%"></i><span>${yen(a.i)}</span></div><div class="bar n"><span>借り換え後</span><i style="width:${b.i/mx*100}%"></i><span>${yen(b.i)}</span></div>`;
+}
+['p','m','r1','r2'].forEach(id=>$(id).addEventListener('input',run));
+['p','m'].forEach(id=>$(id).addEventListener('blur',()=>{const v=num($(id).value);if(v)$(id).value=v.toLocaleString('ja-JP');}));
+run();
+}
+</script>
+<footer class="foot"><div class="wrap">
+<nav><a href="index.html">ホーム</a><a href="karikae.html">借り換えの考え方</a><a href="keisan.html">利息の計算</a><a href="about.html">運営者情報・広告について</a><a href="https://kyoya1210.github.io/kaeseru/privacy.html">アプリのプライバシーポリシー</a></nav>
+<p>© 2026 Kaesel</p>
+<p>お金の貸し付け・借入の勧誘は一切行いません。</p>
+</div></footer>
+</body>
+</html>
