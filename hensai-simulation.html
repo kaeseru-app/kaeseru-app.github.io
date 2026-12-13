@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>借金返済シミュレーション｜複数の借金の完済日・利息・返す順番｜カエセル</title>
+<meta name="description" content="借金返済シミュレーション。借入が複数あっても、まとめて完済日と利息の合計を計算できます。今月どこにいくら払うか、返す順番でいくら変わるか、あといくら増やすと早く終わるかもわかります。無料・登録不要。">
+<link rel="canonical" href="https://kaeseru-app.github.io/hensai-simulation.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="カエセル">
+<meta property="og:title" content="借金返済シミュレーション｜複数の借金の完済日・利息・返す順番｜カエセル">
+<meta property="og:description" content="借金返済シミュレーション。借入が複数あっても、まとめて完済日と利息の合計を計算できます。今月どこにいくら払うか、返す順番でいくら変わるか、あといくら増やすと早く終わるかもわかります。無料・登録不要。">
+<meta property="og:url" content="https://kaeseru-app.github.io/hensai-simulation.html">
+<meta property="og:image" content="https://kaeseru-app.github.io/img/icon-256.png">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#23924F">
+<meta name="google-site-verification" content="aPMFnCL8QRScrEnHgdZq8pM4OdELuXKX5_u7qZHrZaQ">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand r" href="index.html"><img src="img/icon-256.png" alt="">カエセル</a>
+<nav class="menu"><a href="hensai-simulation.html" aria-current="page">返済シミュレーション</a><a href="karikae.html">借り換えの考え方</a><a href="keisan.html">利息の計算</a><a href="about.html">運営者情報</a><a class="dl" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site&amp;mt=8">アプリを入れる</a></nav>
+</div></header>
+<section class="ahead"><div class="wrap read">
+<h1 class="r">借金返済<br>シミュレーション</h1>
+<div class="lines"><p>借入が何件あっても、まとめて完済日と利息の合計を計算できます。</p><p>今月どこにいくら払えばいいかと、返す順番でいくら変わるかもわかります。</p><p>入れた数字はこの画面の中だけで計算し、どこにも送りません。</p></div>
+<a class="appcta" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site&amp;mt=8"><img src="img/icon-256.png" alt="" width="48" height="48"><span class="t"><b>カエセル</b><small>この計算を、毎月自動でやってくれる借金返済アプリ。</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.1zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>無料</span></a>
+</div></section>
+<main class="art"><div class="wrap read">
+<div class="tabs" role="tablist"><button type="button" role="tab" class="on" data-t="multi" aria-selected="true">借入が複数</button><button type="button" role="tab" data-t="one" aria-selected="false">借入が1件</button></div>
+
+<div class="calc" id="multi">
+<div class="drows" id="rows"></div>
+<button type="button" class="addrow" id="add">＋ 借入を足す</button>
+<div class="fields"><label>毎月返せる額の合計<span class="inp"><input id="budget" inputmode="numeric" value="70,000"><span>円</span></span></label>
+<label>返す順番<span class="inp sel"><select id="order"><option value="rate">金利が高い順（おすすめ）</option><option value="bal">残高が少ない順</option></select></span></label></div>
+<div id="mout"></div>
+</div>
+
+<div class="calc" id="one" hidden>
+<div class="fields"><label>借入の残高<span class="inp"><input id="p1" inputmode="numeric" value="1,000,000"><span>円</span></span></label>
+<label>金利（年）<span class="inp"><input id="r1" inputmode="decimal" value="15"><span>%</span></span></label></div>
+<div class="seg" role="radiogroup"><button type="button" class="on" data-m="pay">毎月の返済額から計算</button><button type="button" data-m="term">返済期間から計算</button></div>
+<div class="fields one"><label id="lpay">毎月の返済額<span class="inp"><input id="m1" inputmode="numeric" value="30,000"><span>円</span></span></label>
+<label id="lterm" hidden>返済期間<span class="inp"><input id="t1" inputmode="numeric" value="36"><span>か月</span></span></label></div>
+<div id="oout"></div>
+</div>
+<p class="muted" style="margin-top:12px">毎月の利息を「残高×金利÷12」、毎月の返済額を一定として計算した目安です。</p>
+
+<h2 class="r">結果の見方</h2>
+<ul class="dots">
+<li><b>完済の予定：</b>今月から払い始めた場合に、すべて返し終わる月です。</li>
+<li><b>今月の割り振り：</b>今月、どの借入にいくら払えばいいかです。最低返済額を全部払い、残りを1件に集めています。</li>
+<li><b>返す順番の比較：</b>同じ額を払っても、順番で利息の合計が変わります。</li>
+<li><b>あと少し増やすと：</b>毎月の額を増やしたときに、何か月早く終わり、利息がいくら減るかです。</li>
+</ul>
+
+<h2 class="r">借金返済の早見表</h2>
+<div class="lines"><p>毎月同じ額を返した場合の、完済までの期間と利息の合計です。</p><p>毎月の返済額が利息より少ないと、元金が減らず、いつまでも返し終わりません。</p></div>
+<div class="tbl"><table><thead><tr><th>残高</th><th>金利</th><th>毎月の返済</th><th>完済まで</th><th>利息の合計</th></tr></thead><tbody><tr><td>50万円</td><td>18%</td><td>7,500円</td><td class="ng">返し終わらない</td><td>—</td></tr><tr><td>50万円</td><td>18%</td><td>10,000円</td><td class="big">7年10か月</td><td>約43万円</td></tr><tr><td>50万円</td><td>18%</td><td>20,000円</td><td class="big">2年8か月</td><td>約13万円</td></tr><tr><td>50万円</td><td>18%</td><td>30,000円</td><td class="big">1年8か月</td><td>約8万円</td></tr><tr><td>100万円</td><td>15%</td><td>12,500円</td><td class="ng">返し終わらない</td><td>—</td></tr><tr><td>100万円</td><td>15%</td><td>20,000円</td><td class="big">6年7か月</td><td>約58万円</td></tr><tr><td>100万円</td><td>15%</td><td>30,000円</td><td class="big">3年8か月</td><td>約30万円</td></tr><tr><td>100万円</td><td>15%</td><td>50,000円</td><td class="big">2年</td><td>約16万円</td></tr><tr><td>300万円</td><td>15%</td><td>30,000円</td><td class="ng">返し終わらない</td><td>—</td></tr><tr><td>300万円</td><td>15%</td><td>50,000円</td><td class="big">9年4か月</td><td>約258万円</td></tr><tr><td>300万円</td><td>15%</td><td>100,000円</td><td class="big">3年2か月</td><td>約78万円</td></tr></tbody></table></div>
+<div class="lines"><p>100万円を年15%で借りていると、利息だけで毎月約1万2,500円つきます。</p><p>毎月1万2,500円の返済では、払ったお金がすべて利息に消えて、元金は1円も減りません。</p></div>
+
+<h2 class="r">借金が早く終わる3つのコツ</h2>
+<ol class="num">
+<li><b>余ったお金は、金利がいちばん高い借入に。</b><br>同じ額を払っても、利息の合計がいちばん少なくなります。<br><a href="hensai-junban.html">くわしくは「借金はどれから返す？」へ</a></li>
+<li><b>毎月の額を、少しだけ増やす。</b><br>上の計算の「あと少し増やすと」で、5,000円増やしたときの差を確かめてみてください。</li>
+<li><b>返済中は、新しく借りない。</b><br>空いた枠でまた借りると、計算した完済日が遠のきます。</li>
+</ol>
+
+<h2 class="r">よくある質問</h2>
+<div class="faq">
+<details><summary>計算の結果が、実際の返済と合いません。</summary><p>実際の利息は、多くの場合、日割りで計算されます。</p><p>消費者金融やカードローンには、残高が減ると毎月の返済額も下がる「残高スライド方式」もあります。</p><p>このページは毎月同じ額を返す前提なので、目安として使ってください。</p><p>正確な額は、借入先の会員ページで確認できます。</p></details>
+<details><summary>最低返済額だけを払い続けると、どうなりますか？</summary><p>完済までの期間が長くなり、利息の合計が大きくなります。</p><p>とくに残高スライド方式では、残高が減るほど毎月の返済額も下がるため、終わりが見えにくくなります。</p><p>上の計算で、最低返済額の合計を「毎月返せる額」に入れると、その場合の完済日がわかります。</p></details>
+<details><summary>金利が高い順と、残高が少ない順は、どちらがいいですか？</summary><p>利息の合計が少なくなるのは、金利が高い順です。</p><p>残高が少ない順は、1件目が早く終わるので続けやすい良さがあります。</p><p>上の計算で、両方の差を確かめてから選んでください。</p></details>
+<details><summary>金利の上限はありますか？</summary><p>利息制限法で、元本が10万円未満なら年20%、10万円以上100万円未満なら年18%、100万円以上なら年15%が上限です。</p><p>上限を超える金利を入れると、計算の結果に注意を表示します。</p></details>
+<details><summary>返済が苦しいときは、どうすればいいですか？</summary><p>毎月返せる額が、最低返済額の合計に届かないときは、早めに相談してください。</p><p>法テラス（0570-078374）や、日本貸金業協会の相談窓口（0570-051-051）で、無料で相談できます。</p></details>
+</div>
+
+<h2 class="r">毎月の割り振りは、アプリに任せられる</h2>
+<div class="lines"><p>このシミュレーションと同じ計算を、アプリのカエセルが毎月やってくれます。</p><p>返せる額を入れるだけで、今月どこにいくら払えばいいかが、1画面でわかります。</p><p>払ったら記録するだけで、残りと完済日が自動で更新されます。</p></div>
+<a class="store" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site&amp;mt=8"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.1zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>App Storeで無料</small>ダウンロード</span></a>
+<div class="muted" style="margin-top:32px"><p>このページの計算は目安です。</p><p>実際の返済額や利息は、借入先の契約内容で変わります。</p><p>最終更新：2026年12月</p></div>
+</div></main>
+<script>
+{
+const EX=[["消費者金融A", 500000, 18, 15000], ["クレジットカードのリボ", 300000, 15, 10000], ["銀行カードローン", 800000, 14, 16000], ["家族", 100000, 0, 5000]];
+const $=id=>document.getElementById(id);
+const num=s=>Number(String(s).replace(/[^0-9.]/g,''))||0;
+const yen=v=>Math.round(v).toLocaleString('ja-JP')+'円';
+const man=v=>v>=10000?(Math.round(v/1000)/10).toLocaleString('ja-JP')+'万円':yen(v);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const dur=n=>{const y=Math.floor(n/12),k=n%12;return (y?y+'年':'')+(k?k+'か月':(y?'':'0か月'));};
+const ym=n=>{const d=new Date();d.setDate(1);d.setMonth(d.getMonth()+n-1);return d.getFullYear()+'年'+(d.getMonth()+1)+'月';};
+const cap=b=>b<100000?20:b<1000000?18:15;
+const KEY={rate:(a,b)=>b.r-a.r||a.b-b.b,bal:(a,b)=>a.b-b.b||b.r-a.r};
+function sim(ds,budget,key){
+ ds=ds.map((d,i)=>({...d,i,paid:0}));let n=0,it=0;const first=[],bal=[],end={};
+ while(ds.some(d=>d.b>0.5)&&n<600){n++;
+  for(const d of ds)if(d.b>0){const x=d.b*d.r/1200;d.b+=x;it+=x;}
+  let left=budget;const pay=ds.map(()=>0);
+  for(const d of ds)if(d.b>0){const p=Math.min(d.m,d.b);d.b-=p;left-=p;pay[d.i]+=p;}
+  if(left<-0.5)return {err:'min'};
+  for(const d of ds.filter(d=>d.b>0).sort(key)){const p=Math.min(left,d.b);d.b-=p;left-=p;pay[d.i]+=p;if(left<=0)break;}
+  if(n==1)first.push(...pay);
+  for(const d of ds)if(d.b<=0.5&&!(d.i in end)){d.b=0;end[d.i]=n;}
+  bal.push(ds.reduce((a,d)=>a+Math.max(0,d.b),0));
+ }
+ if(n>=600)return {err:'long'};
+ return {n,it,first,bal,end};
+}
+function row(n,b,r,m){return `<div class="drow"><label class="nm">借入<input value="${esc(n)}" aria-label="借入の名前"></label><label>残高<span class="inp"><input inputmode="numeric" value="${b?b.toLocaleString('ja-JP'):''}"><span>円</span></span></label><label>金利<span class="inp"><input inputmode="decimal" value="${r}"><span>%</span></span></label><label>最低返済額<span class="inp"><input inputmode="numeric" value="${m?m.toLocaleString('ja-JP'):''}"><span>円</span></span></label><button type="button" class="del" aria-label="この借入を消す">×</button></div>`;}
+function read(){return [...document.querySelectorAll('.drow')].map((el,i)=>{const v=el.querySelectorAll('input');return {n:v[0].value.trim()||('借入'+(i+1)),b:num(v[1].value),r:num(v[2].value),m:num(v[3].value)};}).filter(d=>d.b>0);}
+function chart(bal,total){
+ const W=600,H=160,n=bal.length,pts=[[0,total],...bal.map((v,i)=>[i+1,v])];
+ const xy=pts.map(([x,y])=>`${(x/n*W).toFixed(1)},${(H-y/total*H).toFixed(1)}`).join(' ');
+ return `<div class="chart"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-label="残高の推移"><polygon points="0,${H} ${xy} ${W},${H}" fill="var(--gs)"/><polyline points="${xy}" fill="none" stroke="var(--g)" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><div class="cx"><span>今月 ${man(total)}</span><span>${ym(n)} 0円</span></div></div>`;
+}
+function runMulti(){
+ const ds=read(),budget=num($('budget').value),out=$('mout'),key=KEY[$('order').value];
+ if(!ds.length||!budget){out.innerHTML='';return;}
+ const minSum=ds.reduce((a,d)=>a+Math.min(d.m,d.b),0),total=ds.reduce((a,d)=>a+d.b,0);
+ const warn=ds.filter(d=>d.r>cap(d.b)).map(d=>`${esc(d.n)}：利息制限法の上限は、元本が${d.b<100000?'10万円未満なら年20%':d.b<1000000?'10万円以上なら年18%':'100万円以上なら年15%'}です。契約の金利を確かめてください。`);
+ const W=warn.length?`<div class="warnbox">${warn.map(w=>`<p>${w}</p>`).join('')}</div>`:'';
+ if(budget<minSum){out.innerHTML=W+`<div class="win no"><span>毎月返せる額が、最低返済額の合計（${yen(minSum)}）より少なくなっています。返済が苦しいときは、早めに借入先か無料の窓口に相談してください。</span></div>`;return;}
+ const R=sim(ds,budget,key);
+ if(R.err){out.innerHTML=W+'<div class="win no"><span>この条件では、50年たっても返し終わりません。毎月の額を増やすか、無料の窓口に相談してください。</span></div>';return;}
+ const other=sim(ds,budget,$('order').value=='rate'?KEY.bal:KEY.rate);
+ const p5=sim(ds,budget+5000,key),p10=sim(ds,budget+10000,key);
+ const alloc=ds.map((d,i)=>[d,R.first[i]]).sort((a,b)=>b[1]-a[1]);
+ const maxA=Math.max(...alloc.map(a=>a[1]))||1;
+ const gantt=ds.map((d,i)=>[d,R.end[i]]).sort((a,b)=>a[1]-b[1]);
+ const odiff=other.it-R.it;
+ out.innerHTML=W+
+ `<div class="win"><small>完済の予定</small><b class="r">${ym(R.n)}</b><span>あと${dur(R.n)}・利息の合計 ${man(R.it)}・総支払額 ${man(total+R.it)}</span></div>`+
+ `<h3 class="rh">今月の割り振り</h3><div class="alloc">${alloc.map(([d,p])=>`<div class="ak${p>d.m+1?' hi':''}"><span class="an">${esc(d.n)}<small>${d.r}%${p>d.m+1?'・多めに':'・最低額'}</small></span><i style="width:${p/maxA*100}%"></i><b>${yen(p)}</b></div>`).join('')}</div>`+
+ `<h3 class="rh">残高の推移</h3>${chart(R.bal,total)}`+
+ `<h3 class="rh">返し終わる順番</h3><div class="gantt">${gantt.map(([d,e])=>`<div class="gr"><span>${esc(d.n)}</span><i style="width:${e/R.n*100}%"></i><b>${ym(e)}</b></div>`).join('')}</div>`+
+ `<div class="two2"><div class="mini"><small>返す順番を変えると</small><b>${odiff>500?`${$('order').value=='rate'?'残高が少ない順':'金利が高い順'}だと 利息 ${odiff>0?'+':''}${man(Math.abs(odiff))}`:'順番を変えても、ほぼ同じ'}</b><span>${$('order').value=='rate'?'今の順番がいちばん安い':odiff<-500?`金利が高い順なら ${man(-odiff)} 安い`:''}</span></div>`+
+ `<div class="mini"><small>あと少し増やすと</small><b>＋5,000円で ${R.n-p5.n}か月早く</b><span>利息 −${man(R.it-p5.it)}／＋1万円なら ${R.n-p10.n}か月早く・−${man(R.it-p10.it)}</span></div></div>`+
+ `<details class="sched"><summary>毎月の残高を見る</summary><div class="tbl"><table><thead><tr><th>月</th><th>残高の合計</th></tr></thead><tbody>${R.bal.map((v,i)=>`<tr><td>${ym(i+1)}</td><td>${yen(v)}</td></tr>`).join('')}</tbody></table></div></details>`;
+}
+let mode='pay';
+function runOne(){
+ const p=num($('p1').value),r=num($('r1').value),out=$('oout');
+ if(!p){out.innerHTML='';return;}
+ const W=r>cap(p)?`<div class="warnbox"><p>利息制限法の上限は、元本が${p<100000?'10万円未満なら年20%':p<1000000?'10万円以上なら年18%':'100万円以上なら年15%'}です。契約の金利を確かめてください。</p></div>`:'';
+ const mr=r/1200;let m,n;
+ if(mode=='pay'){m=num($('m1').value);if(!m){out.innerHTML='';return;}if(m<=p*mr){out.innerHTML=W+`<div class="win no"><span>毎月の返済額が、毎月つく利息（約${yen(p*mr)}）以下なので、元金が減らず返し終わりません。</span></div>`;return;}}
+ else{n=Math.round(num($('t1').value));if(!n){out.innerHTML='';return;}m=mr?p*mr/(1-Math.pow(1+mr,-n)):p/n;}
+ let b=p,it=0,k=0;const bal=[];
+ while(b>0.5&&k<1200){k++;const x=b*mr;it+=x;b=b+x-Math.min(m,b+x);bal.push(Math.max(0,b));}
+ out.innerHTML=W+`<div class="win"><small>${mode=='pay'?'完済の予定':'毎月の返済額'}</small><b class="r">${mode=='pay'?ym(k):yen(Math.ceil(m))}</b><span>${mode=='pay'?'あと'+dur(k):dur(k)+'で完済（'+ym(k)+'）'}・利息の合計 ${man(it)}・総支払額 ${man(p+it)}</span></div>`+
+ `<h3 class="rh">残高の推移</h3>${chart(bal,p)}`+
+ `<details class="sched"><summary>毎月の残高を見る</summary><div class="tbl"><table><thead><tr><th>月</th><th>残高</th></tr></thead><tbody>${bal.map((v,i)=>`<tr><td>${ym(i+1)}</td><td>${yen(v)}</td></tr>`).join('')}</tbody></table></div></details>`;
+}
+$('rows').innerHTML=EX.map(d=>row(...d)).join('');runMulti();runOne();
+$('rows').addEventListener('input',runMulti);['budget','order'].forEach(id=>$(id).addEventListener('input',runMulti));
+['p1','r1','m1','t1'].forEach(id=>$(id).addEventListener('input',runOne));
+$('rows').addEventListener('click',e=>{if(e.target.classList.contains('del')){e.target.closest('.drow').remove();runMulti();}});
+$('add').addEventListener('click',()=>{$('rows').insertAdjacentHTML('beforeend',row('',0,15,0));});
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b);});$('multi').hidden=b.dataset.t!='multi';$('one').hidden=b.dataset.t!='one';}));
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.seg button').forEach(x=>x.classList.toggle('on',x===b));mode=b.dataset.m;$('lpay').hidden=mode!='pay';$('lterm').hidden=mode=='pay';runOne();}));
+document.addEventListener('focusout',e=>{const el=e.target;if(el.matches&&el.matches('input[inputmode=numeric]')&&el.id!='t1'){const v=num(el.value);if(v)el.value=v.toLocaleString('ja-JP');}});
+}
+</script>
+<footer class="foot"><div class="wrap">
+<nav><a href="index.html">ホーム</a><a href="karikae.html">借り換えの考え方</a><a href="keisan.html">利息の計算</a><a href="hensai-simulation.html">借金返済シミュレーション</a><a href="hensai-junban.html">借金はどれから返す？</a><a href="about.html">運営者情報・広告について</a><a href="privacy.html">プライバシーポリシー</a><a href="https://kyoya1210.github.io/kaeseru/privacy.html">アプリのプライバシーポリシー</a></nav>
+<p>© 2026 Kaesel</p>
+<p>お金の貸し付け・借入の勧誘は一切行いません。</p>
+</div></footer>
+</body>
+</html>
