@@ -6,7 +6,7 @@
 <title>借金返済シミュレーション｜複数の借金の完済日・利息・返す順番｜カエセル</title>
 <meta name="description" content="借金返済シミュレーション。借入が複数あっても、まとめて完済日と利息の合計を計算できます。今月どこにいくら払うか、返す順番でいくら変わるか、あといくら増やすと早く終わるかもわかります。無料・登録不要。">
 <link rel="canonical" href="https://kaeseru-app.github.io/hensai-simulation.html">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="カエセル">
 <meta property="og:title" content="借金返済シミュレーション｜複数の借金の完済日・利息・返す順番｜カエセル">
 <meta property="og:description" content="借金返済シミュレーション。借入が複数あっても、まとめて完済日と利息の合計を計算できます。今月どこにいくら払うか、返す順番でいくら変わるか、あといくら増やすと早く終わるかもわかります。無料・登録不要。">
@@ -15,22 +15,29 @@
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#23924F">
 <meta name="google-site-verification" content="aPMFnCL8QRScrEnHgdZq8pM4OdELuXKX5_u7qZHrZaQ">
-<link rel="icon" href="favicon.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DZP5J067T0"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DZP5J067T0');</script>
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "借金返済シミュレーション｜複数の借金の完済日・利息・返す順番", "description": "借金返済シミュレーション。借入が複数あっても、まとめて完済日と利息の合計を計算できます。今月どこにいくら払うか、返す順番でいくら変わるか、あといくら増やすと早く終わるかもわかります。無料・登録不要。", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Kaesel（カエセル）", "url": "https://kaeseru-app.github.io/about.html"}, "publisher": {"@type": "Organization", "name": "カエセル", "logo": {"@type": "ImageObject", "url": "https://kaeseru-app.github.io/img/icon-256.png"}}, "mainEntityOfPage": "https://kaeseru-app.github.io/hensai-simulation.html", "image": "https://kaeseru-app.github.io/img/icon-256.png"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://kaeseru-app.github.io/"}, {"@type": "ListItem", "position": 2, "name": "計算ツール", "item": "https://kaeseru-app.github.io/tools/"}, {"@type": "ListItem", "position": 3, "name": "借金返済シミュレーション", "item": "https://kaeseru-app.github.io/hensai-simulation.html"}]}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<a class="brand r" href="index.html"><img src="img/icon-256.png" alt="">カエセル</a>
-<nav class="menu"><a href="hensai-simulation.html" aria-current="page">返済シミュレーション</a><a href="karikae.html">借り換えの考え方</a><a href="keisan.html">利息の計算</a><a href="about.html">運営者情報</a><a class="dl" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site&amp;mt=8">アプリを入れる</a></nav>
-</div></header>
+<a class="brand r" href="/"><img src="/img/icon-256.png" alt="">カエセル</a>
+<nav class="menu"><a href="/tools/" aria-current="page">計算ツール</a><a href="/guide/">返し方</a><a href="/risoku/">利息を減らす</a><a href="/okane/">お金を作る</a><a href="/help/">困ったとき</a><a class="dl" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site-hensai-simulation&amp;mt=8" data-pl="header">アプリを入れる</a></nav>
+<button type="button" class="mbtn" id="mbtn" aria-label="メニュー" aria-expanded="false" aria-controls="msheet"><i></i><i></i><i></i></button>
+</div>
+<nav class="msheet" id="msheet" hidden><div class="wrap"><a href="/tools/">計算ツール</a><a href="/guide/">返し方</a><a href="/risoku/">利息を減らす</a><a href="/okane/">お金を作る</a><a href="/help/">困ったとき</a><a href="/articles/">記事一覧</a></div></nav>
+</header>
+<nav class="crumbs" aria-label="現在の場所"><div class="wrap"><a href="/">ホーム</a> <span>›</span> <a href="/tools/">計算ツール</a> <span>›</span> <span aria-current="page">借金返済シミュレーション</span></div></nav>
 <section class="ahead"><div class="wrap read">
 <h1 class="r">借金返済<br>シミュレーション</h1>
 <div class="lines"><p>借入が何件あっても、まとめて完済日と利息の合計を計算できます。</p><p>今月どこにいくら払えばいいかと、返す順番でいくら変わるかもわかります。</p><p>入れた数字はこの画面の中だけで計算し、どこにも送りません。</p></div>
-<a class="appcta" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site&amp;mt=8"><img src="img/icon-256.png" alt="" width="48" height="48"><span class="t"><b>カエセル</b><small>この計算を、毎月自動でやってくれる借金返済アプリ。</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.1zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>無料</span></a>
+<a class="appcta" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site-hensai-simulation&amp;mt=8" data-pl="top"><img src="/img/icon-256.png" alt="" width="48" height="48"><span class="t"><b>カエセル</b><small>この計算を、毎月自動でやってくれる借金返済アプリ。</small></span><span class="go"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.1zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg>無料</span></a>
 </div></section>
 <main class="art"><div class="wrap read">
 <div class="tabs" role="tablist"><button type="button" role="tab" class="on" data-t="multi" aria-selected="true">借入が複数</button><button type="button" role="tab" data-t="one" aria-selected="false">借入が1件</button></div>
@@ -84,7 +91,7 @@
 
 <h2 class="r">毎月の割り振りは、アプリに任せられる</h2>
 <div class="lines"><p>このシミュレーションと同じ計算を、アプリのカエセルが毎月やってくれます。</p><p>返せる額を入れるだけで、今月どこにいくら払えばいいかが、1画面でわかります。</p><p>払ったら記録するだけで、残りと完済日が自動で更新されます。</p></div>
-<a class="store" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site&amp;mt=8"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.1zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>App Storeで無料</small>ダウンロード</span></a>
+<a class="store" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site-hensai-simulation&amp;mt=8" data-pl="bottom"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.1zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>App Storeで無料</small>ダウンロード</span></a>
 <div class="muted" style="margin-top:32px"><p>このページの計算は目安です。</p><p>実際の返済額や利息は、借入先の契約内容で変わります。</p><p>最終更新：2026年12月</p></div>
 </div></main>
 <script>
@@ -121,13 +128,25 @@ function chart(bal,total){
  const xy=pts.map(([x,y])=>`${(x/n*W).toFixed(1)},${(H-y/total*H).toFixed(1)}`).join(' ');
  return `<div class="chart"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-label="残高の推移"><polygon points="0,${H} ${xy} ${W},${H}" fill="var(--gs)"/><polyline points="${xy}" fill="none" stroke="var(--g)" stroke-width="3" vector-effect="non-scaling-stroke"/></svg><div class="cx"><span>今月 ${man(total)}</span><span>${ym(n)} 0円</span></div></div>`;
 }
+const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+function step(k,t,d,u,l){return `<a class="nstep s-${k}" href="${u}" data-step="${k}"><b>${t}</b><small>${d}</small><span>${l} ›</span></a>`;}
+function enc(o){return btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');}
+function handoff(ds,budget){
+ const link='kaeseru://import?d='+enc({v:1,b:budget,d:ds.map(d=>[d.n.slice(0,30),Math.round(d.b),d.r,Math.round(d.m)])});
+ return `<div class="handoff"><div><b>この計画を、アプリで毎月続ける</b><small>${IOS?'入れた借入がそのまま入った状態で、カエセルが開きます。登録はいりません。':'iPhoneでこのページを開くと、入れた借入をそのままアプリに入れられます。'}</small></div><div class="hb">${IOS?`<a class="btn" href="${link}">アプリに入れる</a>`:''}<a class="sub" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site-hensai-simulation&amp;mt=8" data-pl="handoff">${IOS?'アプリをまだ入れていない方':'App Storeで見る'}</a></div></div>`;
+}
+const SK='kaeseru-sim';
+function save(ds,budget){try{localStorage.setItem(SK,JSON.stringify({b:budget,d:ds.map(d=>[d.n,d.b,d.r,d.m])}));}catch(e){}}
+function load(){try{const o=JSON.parse(localStorage.getItem(SK)||'null');if(o&&o.d&&o.d.length)return o;}catch(e){}return null;}
+let fired=false,evt=0;
+function track(){if(fired)return;clearTimeout(evt);evt=setTimeout(()=>{fired=true;window.kev&&kev('sim_calculate',{debts:document.querySelectorAll('.drow').length});},1500);}
 function runMulti(){
  const ds=read(),budget=num($('budget').value),out=$('mout'),key=KEY[$('order').value];
  if(!ds.length||!budget){out.innerHTML='';return;}
  const minSum=ds.reduce((a,d)=>a+Math.min(d.m,d.b),0),total=ds.reduce((a,d)=>a+d.b,0);
  const warn=ds.filter(d=>d.r>cap(d.b)).map(d=>`${esc(d.n)}：利息制限法の上限は、元本が${d.b<100000?'10万円未満なら年20%':d.b<1000000?'10万円以上なら年18%':'100万円以上なら年15%'}です。契約の金利を確かめてください。`);
  const W=warn.length?`<div class="warnbox">${warn.map(w=>`<p>${w}</p>`).join('')}</div>`:'';
- if(budget<minSum){out.innerHTML=W+`<div class="win no"><span>毎月返せる額が、最低返済額の合計（${yen(minSum)}）より少なくなっています。返済が苦しいときは、早めに借入先か無料の窓口に相談してください。</span></div>`;return;}
+ if(budget<minSum){out.innerHTML=W+`<div class="win no"><span>毎月返せる額が、最低返済額の合計（${yen(minSum)}）より少なくなっています。返済が苦しいときは、早めに借入先か無料の窓口に相談してください。</span></div>`+step('help','返済に困ったとき','まずやることと、無料で相談できる窓口をまとめています。','/help/','困ったときのページを見る')+handoff(ds,budget);save(ds,budget);return;}
  const R=sim(ds,budget,key);
  if(R.err){out.innerHTML=W+'<div class="win no"><span>この条件では、50年たっても返し終わりません。毎月の額を増やすか、無料の窓口に相談してください。</span></div>';return;}
  const other=sim(ds,budget,$('order').value=='rate'?KEY.bal:KEY.rate);
@@ -136,9 +155,14 @@ function runMulti(){
  const maxA=Math.max(...alloc.map(a=>a[1]))||1;
  const gantt=ds.map((d,i)=>[d,R.end[i]]).sort((a,b)=>a[1]-b[1]);
  const odiff=other.it-R.it;
+ const hi=ds.filter(d=>d.r>=15&&d.b>=100000);let steps='';
+ if(hi.length){const Rl=sim(ds.map(d=>hi.includes(d)?{...d,r:Math.max(0,d.r-3)}:d),budget,key);const sv=Rl.err?0:R.it-Rl.it;if(sv>=3000)steps+=step('risoku','金利が3%下がると、利息が約'+man(sv)+'減ります',`${hi.map(d=>esc(d.n)+'（'+d.r+'%）').join('、')}の金利を下げられないか、借り換えやおまとめで確かめてみましょう。借りられるかは、申し込み先の審査で決まります。`,'/risoku/','利息を減らす方法を見る');}
+ if(R.n-p5.n>0)steps+=step('okane','毎月あと5,000円作れたら、'+(R.n-p5.n)+'か月早く終わります','固定費を下げる、使っていない物を売る。返済に回すお金の作り方をまとめています。','/okane/','お金を作る方法を見る');
+ save(ds,budget);
  out.innerHTML=W+
  `<div class="win"><small>完済の予定</small><b class="r">${ym(R.n)}</b><span>あと${dur(R.n)}・利息の合計 ${man(R.it)}・総支払額 ${man(total+R.it)}</span></div>`+
  `<h3 class="rh">今月の割り振り</h3><div class="alloc">${alloc.map(([d,p])=>`<div class="ak${p>d.m+1?' hi':''}"><span class="an">${esc(d.n)}<small>${d.r}%${p>d.m+1?'・多めに':'・最低額'}</small></span><i style="width:${p/maxA*100}%"></i><b>${yen(p)}</b></div>`).join('')}</div>`+
+ handoff(ds,budget)+(steps?`<h3 class="rh">あなたへの次の一手</h3><div class="steps">${steps}</div>`:'')+
  `<h3 class="rh">残高の推移</h3>${chart(R.bal,total)}`+
  `<h3 class="rh">返し終わる順番</h3><div class="gantt">${gantt.map(([d,e])=>`<div class="gr"><span>${esc(d.n)}</span><i style="width:${e/R.n*100}%"></i><b>${ym(e)}</b></div>`).join('')}</div>`+
  `<div class="two2"><div class="mini"><small>返す順番を変えると</small><b>${odiff>500?`${$('order').value=='rate'?'残高が少ない順':'金利が高い順'}だと 利息 ${odiff>0?'+':''}${man(Math.abs(odiff))}`:'順番を変えても、ほぼ同じ'}</b><span>${$('order').value=='rate'?'今の順番がいちばん安い':odiff<-500?`金利が高い順なら ${man(-odiff)} 安い`:''}</span></div>`+
@@ -159,9 +183,10 @@ function runOne(){
  `<h3 class="rh">残高の推移</h3>${chart(bal,p)}`+
  `<details class="sched"><summary>毎月の残高を見る</summary><div class="tbl"><table><thead><tr><th>月</th><th>残高</th></tr></thead><tbody>${bal.map((v,i)=>`<tr><td>${ym(i+1)}</td><td>${yen(v)}</td></tr>`).join('')}</tbody></table></div></details>`;
 }
-$('rows').innerHTML=EX.map(d=>row(...d)).join('');runMulti();runOne();
-$('rows').addEventListener('input',runMulti);['budget','order'].forEach(id=>$(id).addEventListener('input',runMulti));
-['p1','r1','m1','t1'].forEach(id=>$(id).addEventListener('input',runOne));
+const saved=load();if(saved)$('budget').value=Number(saved.b).toLocaleString('ja-JP');
+$('rows').innerHTML=(saved?saved.d:EX).map(d=>row(...d)).join('');runMulti();runOne();
+$('rows').addEventListener('input',()=>{runMulti();track();});['budget','order'].forEach(id=>$(id).addEventListener('input',()=>{runMulti();track();}));
+['p1','r1','m1','t1'].forEach(id=>$(id).addEventListener('input',()=>{runOne();track();}));
 $('rows').addEventListener('click',e=>{if(e.target.classList.contains('del')){e.target.closest('.drow').remove();runMulti();}});
 $('add').addEventListener('click',()=>{$('rows').insertAdjacentHTML('beforeend',row('',0,15,0));});
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b);});$('multi').hidden=b.dataset.t!='multi';$('one').hidden=b.dataset.t!='one';}));
@@ -169,10 +194,28 @@ document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',(
 document.addEventListener('focusout',e=>{const el=e.target;if(el.matches&&el.matches('input[inputmode=numeric]')&&el.id!='t1'){const v=num(el.value);if(v)el.value=v.toLocaleString('ja-JP');}});
 }
 </script>
+<section class="related"><div class="wrap read"><h2 class="r">あわせて読みたい</h2><div class="acards"><a class="acard" href="/keisan.html"><span class="clab c-risoku">利息を減らす</span><b>借り換えで利息はいくら減る？計算ツール</b><small>今の金利と借り換え後の金利で、利息の合計と完済までの期間を比べます。</small></a><a class="acard" href="/hensai-junban.html"><span class="clab c-guide">返し方</span><b>借金はどれから返す？金利が高い順がいちばん安い理由</b><small>最低額を全部払い、余りを金利がいちばん高い借入へ。理由を数字で確かめます。</small></a><a class="acard" href="/karikae.html"><span class="clab c-risoku">利息を減らす</span><b>借金の借り換え・おまとめの考え方</b><small>金利の上限、総量規制の例外、申し込む前の注意点。</small></a></div></div></section>
 <footer class="foot"><div class="wrap">
-<nav><a href="index.html">ホーム</a><a href="karikae.html">借り換えの考え方</a><a href="keisan.html">利息の計算</a><a href="hensai-simulation.html">借金返済シミュレーション</a><a href="hensai-junban.html">借金はどれから返す？</a><a href="about.html">運営者情報・広告について</a><a href="privacy.html">プライバシーポリシー</a><a href="https://kyoya1210.github.io/kaeseru/privacy.html">アプリのプライバシーポリシー</a></nav>
+<div class="fcols"><div><b>計算ツール</b><a href="/hensai-simulation.html">借金返済シミュレーション</a><a href="/keisan.html">借り換えで利息はいくら減る？計算ツール</a><a class="all" href="/tools/">一覧を見る</a></div><div><b>返し方</b><a href="/hensai-junban.html">借金はどれから返す？金利が高い順がいちばん安い理由</a><a class="all" href="/guide/">一覧を見る</a></div><div><b>利息を減らす</b><a href="/keisan.html">借り換えで利息はいくら減る？計算ツール</a><a href="/karikae.html">借金の借り換え・おまとめの考え方</a><a class="all" href="/risoku/">一覧を見る</a></div><div><b>お金を作る</b><a class="all" href="/okane/">一覧を見る</a></div><div><b>困ったとき</b><a class="all" href="/help/">一覧を見る</a></div></div>
+<nav class="fsite"><a href="/">ホーム</a><a href="/articles/">記事一覧</a><a href="/about.html">運営者情報・広告について</a><a href="/privacy.html">プライバシーポリシー</a><a href="https://kyoya1210.github.io/kaeseru/privacy.html">アプリのプライバシーポリシー</a></nav>
 <p>© 2026 Kaesel</p>
 <p>お金の貸し付け・借入の勧誘は一切行いません。</p>
 </div></footer>
+<script>
+{
+const page=location.pathname;
+window.kev=function(name,params){try{if(window.gtag)gtag('event',name,Object.assign({page_path:page},params||{}));}catch(e){}};
+document.addEventListener('click',function(e){
+ const a=e.target.closest&&e.target.closest('a,button');if(!a)return;
+ const h=a.getAttribute('href')||'';
+ if(h.indexOf('apps.apple.com')>-1)kev('app_store_click',{placement:a.dataset.pl||'other'});
+ else if(h.indexOf('kaeseru://')===0)kev('app_handoff_click',{});
+ else if(a.dataset.step)kev('next_step_click',{step:a.dataset.step});
+ else if(a.dataset.aff)kev('affiliate_click',{program:a.dataset.aff});
+});
+const mb=document.getElementById('mbtn'),ms=document.getElementById('msheet');
+if(mb&&ms)mb.addEventListener('click',function(){const o=ms.hidden;ms.hidden=!o;mb.setAttribute('aria-expanded',String(o));});
+}
+</script>
 </body>
 </html>

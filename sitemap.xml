@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://kaeseru-app.github.io/</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://kaeseru-app.github.io/hensai-simulation.html</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://kaeseru-app.github.io/karikae.html</loc><lastmod>2026-12-12</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/tools/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/guide/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/risoku/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/okane/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/help/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/articles/</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/hensai-simulation.html</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://kaeseru-app.github.io/keisan.html</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://kaeseru-app.github.io/about.html</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://kaeseru-app.github.io/hensai-junban.html</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://kaeseru-app.github.io/privacy.html</loc><lastmod>2026-12-12</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/karikae.html</loc><lastmod>2026-12-12</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/about.html</loc><lastmod>2026-12-13</lastmod></url>
+<url><loc>https://kaeseru-app.github.io/privacy.html</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>
