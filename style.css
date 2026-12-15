@@ -395,3 +395,13 @@ td.ng{color:var(--a);font-weight:800}
 .wrapup li::marker{color:var(--g);font-weight:800}
 @media (max-width:640px){.ahead .ahero{grid-template-columns:minmax(0,1fr) 84px}.ahead .ahero img{width:84px}.art h2.ah{gap:12px}.ah .no{width:50px;height:50px;font-size:21px;border-radius:15px}.conds{grid-template-columns:1fr}.conds li{flex-direction:row;align-items:center}.conds li span{flex:none}.kgrid{grid-template-columns:1fr}.eq{gap:4px}.eq div{padding:10px 6px}.eq i{font-size:16px}.merge{grid-template-columns:minmax(0,1fr)}.merge .ar2{justify-self:center;transform:rotate(90deg)}.stat{padding:12px}.stat b{font-size:20px}.stats{gap:8px}}
 @media (max-width:640px){.art table{font-size:13px}.art th,.art td{padding:10px 9px}.art td{white-space:nowrap}.art td:first-child{white-space:normal;min-width:6.5em}}
+/* 広告（PR） */
+.adnote{font-size:13px;color:var(--sub);margin:28px 0 8px}
+.adc{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin:12px 0}
+.adh{display:flex;align-items:center;gap:8px;margin:0 0 4px;font-size:13px;font-weight:700;color:var(--sub)}
+.adh .pr{font-size:11px;font-weight:800;border:1px solid var(--sub);border-radius:4px;padding:0 5px;line-height:1.6}
+.adn{display:block;font-size:18px;line-height:1.45;margin-bottom:6px}
+.adc ul{margin:0 0 14px;padding-left:1.2em;color:var(--sub);font-size:15px}
+.adc li{margin:2px 0}
+.adc .btn{width:100%;justify-content:center}
+.adpx{position:absolute;width:1px;height:1px;opacity:0}
