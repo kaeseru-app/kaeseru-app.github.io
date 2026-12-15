@@ -83,7 +83,7 @@
 <h2 class="ah" id="erabi"><span class="no">7</span><span class="tt">おまとめローンの選び方</span></h2><p class="lead">金利の上限・返済期間・毎月の返済額・追加で借りられるかを確かめます。</p>
 <div class="lines"><p>おまとめローンは、銀行と消費者金融のどちらでも扱っています。</p></div>
 <div class="pc"><div class="pci n"><span class="ic" aria-hidden="true">1</span><div><b>銀行のおまとめ・借り換えローン</b><p>金利が低めなことが多い一方で、審査は厳しめです。</p></div></div><div class="pci n"><span class="ic" aria-hidden="true">2</span><div><b>消費者金融のおまとめ専用ローン</b><p>総量規制の例外として申し込めます。</p><p>追加の借入はできないのが一般的です。</p></div></div></div>
-<p class="adnote">ここから先は広告です。申し込む前に、上の計算で得になるかを確かめてください。</p><div class="adc"><p class="adh"><span class="pr">PR</span>おまとめローン</p><b class="adn">デイリーキャッシング</b><ul><li>全国対応</li><li>フリーローン・おまとめローン・不動産担保ローンを扱う</li><li>ネットで24時間申し込める</li></ul><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BIQIG+C4ER76+4WSG+614CX" rel="nofollow sponsored noopener" target="_blank" data-aff="daily-cashing">公式サイトで条件を見る</a><img class="adpx" src="https://www13.a8.net/0.gif?a8mat=4BIQIG+C4ER76+4WSG+614CX" width="1" height="1" alt=""></div>
+<div class="adblk" id="ad"><div class="adnote"><p>ここから先は広告です。</p><p>申し込む前に、上の計算で得になるかを確かめてください。</p></div><div class="adc"><p class="adh"><span class="pr">PR</span>おまとめローン</p><b class="adn">デイリーキャッシング</b><p class="chips"><span>全国対応</span><span>おまとめローンあり</span><span>ネットで24時間申込</span></p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BIQIG+C4ER76+4WSG+614CX" rel="nofollow sponsored noopener" target="_blank" data-aff="daily-cashing">公式サイトで条件を見る</a><img class="adpx" src="https://www13.a8.net/0.gif?a8mat=4BIQIG+C4ER76+4WSG+614CX" width="1" height="1" alt=""></div></div>
 <div class="lines"><p>借入が多く、おまとめでも返済が難しそうなときは、借り換えより先に、無料の窓口に相談してください。</p></div>
 <a class="linkcard" href="/help/"><span><small>こまったときは</small><b>返済に困ったときの相談先</b></span><i aria-hidden="true">→</i></a>
 
@@ -122,7 +122,7 @@ function run(){
  const diff=A.it-B.it,mx=Math.max(A.it,B.it)||1,good=diff>0;
  out.innerHTML=`<div class="win${good?'':' no'}"><small>まとめると</small><b class="r">${good?'利息 '+man(diff)+' 減る':'利息 '+man(-diff)+' 増える'}</b><span>完済まで ${dur(A.n)} → ${dur(B.n)}</span></div>`+
  `<div class="bars"><div class="bar"><span>今のまま</span><i style="width:${A.it/mx*100}%"></i><span>${man(A.it)}・${dur(A.n)}</span></div><div class="bar n"><span>まとめた後</span><i style="width:${B.it/mx*100}%"></i><span>${man(B.it)}・${dur(B.n)}</span></div></div>`+
- (good?'':`<p class="muted" style="margin-top:10px">毎月の返済額を今と同じくらいにすると、得になるか確かめてみてください。</p>`);
+ (good?`<a class="cta" href="#ad" style="margin-top:14px">得になる人向けの申し込み先を見る</a>`:`<p class="muted" style="margin-top:10px">毎月の返済額を今と同じくらいにすると、得になるか確かめてみてください。</p>`);
 }
 $('rows').innerHTML=EX.map(d=>row(...d)).join('');run();
 $('rows').addEventListener('input',()=>{run();track();});['now','nr','nm'].forEach(id=>$(id).addEventListener('input',()=>{run();track();}));
