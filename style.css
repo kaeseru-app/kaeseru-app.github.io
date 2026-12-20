@@ -596,3 +596,6 @@ table.sm{font-size:14px}table.sm td{white-space:normal}
 .date2{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px 12px;font-size:12px;color:var(--sub);margin:0 0 4px}
 .ahead2+main.art{padding-top:12px}
 @media (min-width:720px){.h1b{font-size:26px}}
+/* トップの見出し下の文は、記事の「ここがポイント」の見た目にしない */
+.hero .lead{background:none;border:0;border-radius:0;padding:0;font-weight:400;color:inherit;margin:0 0 20px}
+.hero .lead::before{content:none}
