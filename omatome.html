@@ -17,6 +17,7 @@
 <meta name="google-site-verification" content="aPMFnCL8QRScrEnHgdZq8pM4OdELuXKX5_u7qZHrZaQ">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DZP5J067T0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DZP5J067T0');</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","101satdg7rp");</script>
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -70,14 +71,14 @@
 
 <h2 class="ah" id="calc"><span class="no">5</span><span class="tt">自分の場合を計算する</span></h2>
 <div class="lines"><p>今の借入と、まとめた後の金利・毎月の返済額を入れてください。</p><p>利息の合計と完済までの期間を比べて、得か損かを出します。</p><p>入れた数字はこの画面の中だけで計算し、どこにも送りません。</p></div>
-<div class="calc">
+<div class="calc" data-clarity-mask="True">
 <p class="rh" style="margin-top:0">今の借入</p>
-<div class="drows" id="rows"></div>
+<div class="drows" id="rows" data-clarity-mask="True"></div>
 <button type="button" class="addrow" id="add">＋ 借入を足す</button>
 <div class="fields"><label>今、毎月払っている合計<span class="inp"><input id="now" inputmode="numeric" value="60,000"><span>円</span></span></label>
 <label>まとめた後の金利（年）<small id="caphint">合計100万円以上なら、上限は年15%</small><span class="inp"><input id="nr" inputmode="decimal" value="14"><span>%</span></span></label>
 <label>まとめた後の毎月の返済<span class="inp"><input id="nm" inputmode="numeric" value="60,000"><span>円</span></span></label></div>
-<div id="oout"></div>
+<div id="oout" data-clarity-mask="True"></div>
 </div>
 
 <h2 class="ah" id="check"><span class="no">6</span><span class="tt">申し込む前のチェックリスト</span></h2><p class="lead">5つ全部にチェックがついたら、申し込みを考えてもいい状態です。</p>

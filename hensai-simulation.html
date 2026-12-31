@@ -17,6 +17,7 @@
 <meta name="google-site-verification" content="aPMFnCL8QRScrEnHgdZq8pM4OdELuXKX5_u7qZHrZaQ">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DZP5J067T0"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DZP5J067T0');</script>
+<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","101satdg7rp");</script>
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,21 +48,21 @@
 <div class="lines"><p>いま入っている数字は例です。</p><p>入れた数字はこの画面の中だけで計算し、どこにも送りません。</p></div>
 <div class="tabs" role="tablist"><button type="button" role="tab" class="on" data-t="multi" aria-selected="true">借入が複数</button><button type="button" role="tab" data-t="one" aria-selected="false">借入が1件</button></div>
 
-<div class="calc" id="multi">
-<div class="drows" id="rows"></div>
+<div class="calc" id="multi" data-clarity-mask="True">
+<div class="drows" id="rows" data-clarity-mask="True"></div>
 <button type="button" class="addrow" id="add">＋ 借入を足す</button>
 <div class="fields"><label>毎月返せる額の合計<span class="inp"><input id="budget" inputmode="numeric" value="70,000"><span>円</span></span></label>
 <label>返す順番<span class="inp sel"><select id="order"><option value="rate">金利が高い順（おすすめ）</option><option value="bal">残高が少ない順</option></select></span></label></div>
-<div id="mout"></div>
+<div id="mout" data-clarity-mask="True"></div>
 </div>
 
-<div class="calc" id="one" hidden>
+<div class="calc" id="one" hidden data-clarity-mask="True">
 <div class="fields"><label>借入の残高<span class="inp"><input id="p1" inputmode="numeric" value="1,000,000"><span>円</span></span></label>
 <label>金利（年）<span class="inp"><input id="r1" inputmode="decimal" value="15"><span>%</span></span></label></div>
 <div class="seg" role="radiogroup"><button type="button" class="on" data-m="pay">毎月の返済額から計算</button><button type="button" data-m="term">返済期間から計算</button></div>
 <div class="fields one"><label id="lpay">毎月の返済額<span class="inp"><input id="m1" inputmode="numeric" value="30,000"><span>円</span></span></label>
 <label id="lterm" hidden>返済期間<span class="inp"><input id="t1" inputmode="numeric" value="36"><span>か月</span></span></label></div>
-<div id="oout"></div>
+<div id="oout" data-clarity-mask="True"></div>
 </div>
 <p class="muted" style="margin-top:12px">毎月の利息を「残高×金利÷12」、毎月の返済額を一定として計算した目安です。</p>
 
