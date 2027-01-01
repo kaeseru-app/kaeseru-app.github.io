@@ -25,6 +25,10 @@
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "借金返済シミュレーション｜複数の借金の完済日・利息・返す順番", "description": "借金返済シミュレーション。借入が複数あっても、まとめて完済日と利息の合計を計算できます。今月どこにいくら払うか、返す順番でいくら変わるか、あといくら増やすと早く終わるかもわかります。無料・登録不要。", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "カエセル編集部", "url": "https://kaeseru-app.github.io/about.html"}, "publisher": {"@type": "Organization", "name": "カエセル", "logo": {"@type": "ImageObject", "url": "https://kaeseru-app.github.io/img/icon-256.png"}}, "mainEntityOfPage": "https://kaeseru-app.github.io/hensai-simulation.html", "image": "https://kaeseru-app.github.io/img/eyecatch-hensai-simulation.jpg"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://kaeseru-app.github.io/"}, {"@type": "ListItem", "position": 2, "name": "計算ツール", "item": "https://kaeseru-app.github.io/tools/"}, {"@type": "ListItem", "position": 3, "name": "借金返済シミュレーション", "item": "https://kaeseru-app.github.io/hensai-simulation.html"}]}</script>
+<style>
+.two{display:grid;gap:10px;margin:0 0 14px}.two>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}.two p{margin:0}.two .tl{font-size:13px;font-weight:700;color:var(--gt)}.two .tn{font-size:16px;font-weight:800;margin:2px 0 10px}.two .btn{width:100%;justify-content:center;background:#C4500A}.two .teln{margin-top:8px}.teln{font-size:13px;line-height:1.7;color:var(--sub);text-align:center;margin:8px 0 0}
+.adblk{scroll-margin-top:80px}.adn2{margin:10px 0 18px;font-size:13px}.adn2 p{margin:0}.adlead{font-size:17px;font-weight:800;line-height:1.6;margin:0 0 4px}.adlead b{color:var(--gt);display:inline-block}.adsub{font-size:14px;line-height:1.7;margin:0 0 10px;color:var(--sub)}.slot:not(:empty){margin-top:22px;padding-top:4px}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -64,6 +68,8 @@
 <label id="lterm" hidden>返済期間<span class="inp"><input id="t1" inputmode="numeric" value="36"><span>か月</span></span></label></div>
 <div id="oout" data-clarity-mask="True"></div>
 </div>
+<template id="tSoudan"><div class="adblk"><p class="adlead"></p><p class="adsub"></p><div class="adnote"><p>無料の相談先（広告）</p></div><div class="two"><div><p class="tl">1社140万円まで・費用をおさえたい</p><p class="tn">アース司法書士事務所</p><a class="btn" href="https://h.accesstrade.net/sp/cc?rk=0100p36600p65j" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank" data-aff="earth">▶ 無料相談はこちら</a><p class="teln">申し込むと、事務所から確認の電話が来ます。<br>電話に出ると、相談に進めます。</p></div><div><p class="tl">1社140万円をこえる・夜や土日に電話したい</p><p class="tn">シン・イストワール法律事務所（弁護士）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BIQIG+BNQM9E+4FR4+5YRHE" rel="nofollow sponsored noopener" target="_blank" data-aff="histoire">▶ 無料相談はこちら</a><img class="adpx" src="https://www13.a8.net/0.gif?a8mat=4BIQIG+BNQM9E+4FR4+5YRHE" width="1" height="1" alt=""></div></div><p class="muted">以前の「弁護士法人イストワール法律事務所」は、2022年12月に業務停止10か月の処分を受けています。いまのシン・イストワール法律事務所は、代表が別の弁護士です。</p></div></template>
+<template id="tLoan"><div class="adblk"><p class="adlead"></p><p class="adsub"></p><div class="adnote"><p>金利を下げてまとめるローン（広告）</p></div><div class="adc"><p class="adh"><span class="pr">PR</span>おまとめローン</p><b class="adn">デイリーキャッシング</b><p class="chips"><span>年8.5〜14.5%</span><span>50万〜600万円</span><span>全国対応</span></p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BIQIG+C4ER76+4WSG+614CX" rel="nofollow sponsored noopener" target="_blank" data-aff="daily-cashing">公式サイトで条件を見る</a><img class="adpx" src="https://www13.a8.net/0.gif?a8mat=4BIQIG+C4ER76+4WSG+614CX" width="1" height="1" alt=""></div><div class="muted adn2"><p>借りられるかと金利は、審査で決まります。</p><p>毎月の返済額を下げると、利息が増えることがあります。</p><p>カードの買い物のリボは、まとめられないことがあります。</p></div></div></template>
 <p class="muted" style="margin-top:12px">毎月の利息を「残高×金利÷12」、毎月の返済額を一定として計算した目安です。</p>
 
 <h2 class="r">結果の見方</h2>
@@ -99,7 +105,7 @@
 <h2 class="r">毎月の割り振りは、アプリに任せられる</h2>
 <div class="lines"><p>このシミュレーションと同じ計算を、アプリのカエセルが毎月やってくれます。</p><p>返せる額を入れるだけで、今月どこにいくら払えばいいかが、1画面でわかります。</p><p>払ったら記録するだけで、残りと完済日が自動で更新されます。</p></div>
 <a class="store" href="https://apps.apple.com/app/apple-store/id6819825766?pt=128977614&amp;ct=site-hensai-simulation&amp;mt=8" data-pl="bottom"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.3.8 1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4.1zM13.9 5.3c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></svg><span><small>App Storeで無料</small>ダウンロード</span></a>
-<div class="muted" style="margin-top:32px"><p>このページの計算は目安です。</p><p>実際の返済額や利息は、借入先の契約内容で変わります。</p><p>最終更新：2026年12月</p></div>
+<div class="muted" style="margin-top:32px"><p>このページの計算は目安です。</p><p>実際の返済額や利息は、借入先の契約内容で変わります。</p><p>最終更新：2027年1月</p></div>
 </div></main>
 <script>
 {
@@ -112,6 +118,10 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const dur=n=>{const y=Math.floor(n/12),k=n%12;return (y?y+'年':'')+(k?k+'か月':(y?'':'0か月'));};
 const ym=n=>{const d=new Date();d.setDate(1);d.setMonth(d.getMonth()+n-1);return d.getFullYear()+'年'+(d.getMonth()+1)+'月';};
 const cap=b=>b<100000?20:b<1000000?18:15;
+const AD={};
+function ad(kind,lead,sub,box){const k=box.id||'x';if(!kind){box.replaceChildren();return;}
+ const key=k+kind;if(!AD[key])AD[key]=$(kind==='loan'?'tLoan':'tSoudan').content.firstElementChild.cloneNode(true);
+ const n=AD[key];n.querySelector('.adlead').innerHTML=lead;n.querySelector('.adsub').textContent=sub;if(box.firstChild!==n)box.replaceChildren(n);}
 const KEY={rate:(a,b)=>b.r-a.r||a.b-b.b,bal:(a,b)=>a.b-b.b||b.r-a.r};
 function sim(ds,budget,key){
  ds=ds.map((d,i)=>({...d,i,paid:0}));let n=0,it=0;const first=[],bal=[],end={};
@@ -153,9 +163,9 @@ function runMulti(){
  const minSum=ds.reduce((a,d)=>a+Math.min(d.m,d.b),0),total=ds.reduce((a,d)=>a+d.b,0);
  const warn=ds.filter(d=>d.r>cap(d.b)).map(d=>`${esc(d.n)}：利息制限法の上限は、元本が${d.b<100000?'10万円未満なら年20%':d.b<1000000?'10万円以上なら年18%':'100万円以上なら年15%'}です。契約の金利を確かめてください。`);
  const W=warn.length?`<div class="warnbox">${warn.map(w=>`<p>${w}</p>`).join('')}</div>`:'';
- if(budget<minSum){out.innerHTML=W+`<div class="win no"><span>毎月返せる額が、最低返済額の合計（${yen(minSum)}）より少なくなっています。返済が苦しいときは、早めに借入先か無料の窓口に相談してください。</span></div>`+step('help','返済に困ったとき','まずやることと、無料で相談できる窓口をまとめています。','/help/','困ったときのページを見る')+handoff(ds,budget);save(ds,budget);return;}
+ if(budget<minSum){out.innerHTML=W+`<div class="win no"><span>毎月返せる額が、最低返済額の合計（${yen(minSum)}）より少なくなっています。返済が苦しいときは、早めに借入先か無料の窓口に相談してください。</span></div><div class="slot" id="s1"></div>`+step('help','返済に困ったとき','まずやることと、無料で相談できる窓口をまとめています。','/help/','困ったときのページを見る')+handoff(ds,budget);ad('soudan',`あと${yen(minSum-budget)}足りません。<b>遅れる前に、毎月の額を減らせるか聞けます</b>`,'相談は無料です。話を聞いてから決められます。',$('s1'));save(ds,budget);return;}
  const R=sim(ds,budget,key);
- if(R.err){out.innerHTML=W+'<div class="win no"><span>この条件では、50年たっても返し終わりません。毎月の額を増やすか、無料の窓口に相談してください。</span></div>';return;}
+ if(R.err){out.innerHTML=W+'<div class="win no"><span>この条件では、50年たっても返し終わりません。毎月の額を増やすか、無料の窓口に相談してください。</span></div><div class="slot" id="s1"></div>';ad('soudan','このままだと終わりません。<b>これからの利息をなくす方法があります</b>','「任意整理」という方法です。自分が使えるかは、無料で聞けます。',$('s1'));return;}
  const other=sim(ds,budget,$('order').value=='rate'?KEY.bal:KEY.rate);
  const p5=sim(ds,budget+5000,key),p10=sim(ds,budget+10000,key);
  const alloc=ds.map((d,i)=>[d,R.first[i]]).sort((a,b)=>b[1]-a[1]);
@@ -163,18 +173,22 @@ function runMulti(){
  const gantt=ds.map((d,i)=>[d,R.end[i]]).sort((a,b)=>a[1]-b[1]);
  const odiff=other.it-R.it;
  const hi=ds.filter(d=>d.r>=15&&d.b>=100000);let steps='';
- if(hi.length){const Rl=sim(ds.map(d=>hi.includes(d)?{...d,r:Math.max(0,d.r-3)}:d),budget,key);const sv=Rl.err?0:R.it-Rl.it;if(sv>=3000)steps+=step('risoku','金利が3%下がると、利息が約'+man(sv)+'減ります',`${hi.map(d=>esc(d.n)+'（'+d.r+'%）').join('、')}の金利を下げられないか、借り換えやおまとめで確かめてみましょう。借りられるかは、申し込み先の審査で決まります。`,'/risoku/','利息を減らす方法を見る');}
+ const mt=ds.filter(d=>d.r>14.5),mb=mt.reduce((a,d)=>a+d.b,0);let msv=0;
+ if(R.n<=60&&mt.length>1&&mb>=500000&&mb<=6000000){const Rm=sim(ds.map(d=>mt.includes(d)?{...d,r:14.5}:d),budget,key);msv=Rm.err?0:R.it-Rm.it;}
+ const kind=R.n>60?'soudan':msv>=10000?'loan':'';
+ if(hi.length&&kind!=='loan'){const Rl=sim(ds.map(d=>hi.includes(d)?{...d,r:Math.max(0,d.r-3)}:d),budget,key);const sv=Rl.err?0:R.it-Rl.it;if(sv>=3000)steps+=step('risoku','金利が3%下がると、利息が約'+man(sv)+'減ります',`${hi.map(d=>esc(d.n)+'（'+d.r+'%）').join('、')}の金利を下げられないか、借り換えやおまとめで確かめてみましょう。借りられるかは、申し込み先の審査で決まります。`,'/risoku/','利息を減らす方法を見る');}
  if(R.n-p5.n>0)steps+=step('okane','毎月あと5,000円作れたら、'+(R.n-p5.n)+'か月早く終わります','固定費を下げる、使っていない物を売る。返済に回すお金の作り方をまとめています。','/okane/','お金を作る方法を見る');
  save(ds,budget);
  out.innerHTML=W+
  `<div class="win"><small>完済の予定</small><b class="r">${ym(R.n)}</b><span>あと${dur(R.n)}・利息の合計 ${man(R.it)}・総支払額 ${man(total+R.it)}</span></div>`+
  `<h3 class="rh">今月の割り振り</h3><div class="alloc">${alloc.map(([d,p])=>`<div class="ak${p>d.m+1?' hi':''}"><span class="an">${esc(d.n)}<small>${d.r}%${p>d.m+1?'・多めに':'・最低額'}</small></span><i style="width:${p/maxA*100}%"></i><b>${yen(p)}</b></div>`).join('')}</div>`+
- handoff(ds,budget)+(steps?`<h3 class="rh">あなたへの次の一手</h3><div class="steps">${steps}</div>`:'')+
+ handoff(ds,budget)+(steps||kind?'<h3 class="rh">あなたへの次の一手</h3>':'')+'<div class="slot" id="s1"></div>'+(steps?`<div class="steps">${steps}</div>`:'')+
  `<h3 class="rh">残高の推移</h3>${chart(R.bal,total)}`+
  `<h3 class="rh">返し終わる順番</h3><div class="gantt">${gantt.map(([d,e])=>`<div class="gr"><span>${esc(d.n)}</span><i style="width:${e/R.n*100}%"></i><b>${ym(e)}</b></div>`).join('')}</div>`+
  `<div class="two2"><div class="mini"><small>返す順番を変えると</small><b>${odiff>500?`${$('order').value=='rate'?'残高が少ない順':'金利が高い順'}だと 利息 ${odiff>0?'+':''}${man(Math.abs(odiff))}`:'順番を変えても、ほぼ同じ'}</b><span>${$('order').value=='rate'?'今の順番がいちばん安い':odiff<-500?`金利が高い順なら ${man(-odiff)} 安い`:''}</span></div>`+
  `<div class="mini"><small>あと少し増やすと</small><b>＋5,000円で ${R.n-p5.n}か月早く</b><span>利息 −${man(R.it-p5.it)}／＋1万円なら ${R.n-p10.n}か月早く・−${man(R.it-p10.it)}</span></div></div>`+
  `<details class="sched"><summary>毎月の残高を見る</summary><div class="tbl"><table><thead><tr><th>月</th><th>残高の合計</th></tr></thead><tbody>${R.bal.map((v,i)=>`<tr><td>${ym(i+1)}</td><td>${yen(v)}</td></tr>`).join('')}</tbody></table></div></details>`;
+ ad(kind,kind==='loan'?`年14.5%でまとめられたら、利息が<b>約${man(msv)}減ります</b>`:`完済まで${dur(R.n)}。<b>利息をなくして、早く終わらせる方法もあります</b>`,kind==='loan'?`${mt.length}件・合計${man(mb)}を、毎月の額を変えずに返した場合です。`:'「任意整理」という方法です。自分が使えるかは、無料で聞けます。',$('s1'));
 }
 let mode='pay';
 function runOne(){
@@ -182,13 +196,14 @@ function runOne(){
  if(!p){out.innerHTML='';return;}
  const W=r>cap(p)?`<div class="warnbox"><p>利息制限法の上限は、元本が${p<100000?'10万円未満なら年20%':p<1000000?'10万円以上なら年18%':'100万円以上なら年15%'}です。契約の金利を確かめてください。</p></div>`:'';
  const mr=r/1200;let m,n;
- if(mode=='pay'){m=num($('m1').value);if(!m){out.innerHTML='';return;}if(m<=p*mr){out.innerHTML=W+`<div class="win no"><span>毎月の返済額が、毎月つく利息（約${yen(p*mr)}）以下なので、元金が減らず返し終わりません。</span></div>`;return;}}
+ if(mode=='pay'){m=num($('m1').value);if(!m){out.innerHTML='';return;}if(m<=p*mr){out.innerHTML=W+`<div class="win no"><span>毎月の返済額が、毎月つく利息（約${yen(p*mr)}）以下なので、元金が減らず返し終わりません。</span></div><div class="slot" id="s2"></div>`;ad('soudan','このままだと終わりません。<b>これからの利息をなくす方法があります</b>','「任意整理」という方法です。自分が使えるかは、無料で聞けます。',$('s2'));return;}}
  else{n=Math.round(num($('t1').value));if(!n){out.innerHTML='';return;}m=mr?p*mr/(1-Math.pow(1+mr,-n)):p/n;}
  let b=p,it=0,k=0;const bal=[];
  while(b>0.5&&k<1200){k++;const x=b*mr;it+=x;b=b+x-Math.min(m,b+x);bal.push(Math.max(0,b));}
- out.innerHTML=W+`<div class="win"><small>${mode=='pay'?'完済の予定':'毎月の返済額'}</small><b class="r">${mode=='pay'?ym(k):yen(Math.ceil(m))}</b><span>${mode=='pay'?'あと'+dur(k):dur(k)+'で完済（'+ym(k)+'）'}・利息の合計 ${man(it)}・総支払額 ${man(p+it)}</span></div>`+
+ out.innerHTML=W+`<div class="win"><small>${mode=='pay'?'完済の予定':'毎月の返済額'}</small><b class="r">${mode=='pay'?ym(k):yen(Math.ceil(m))}</b><span>${mode=='pay'?'あと'+dur(k):dur(k)+'で完済（'+ym(k)+'）'}・利息の合計 ${man(it)}・総支払額 ${man(p+it)}</span></div><div class="slot" id="s2"></div>`+
  `<h3 class="rh">残高の推移</h3>${chart(bal,p)}`+
  `<details class="sched"><summary>毎月の残高を見る</summary><div class="tbl"><table><thead><tr><th>月</th><th>残高</th></tr></thead><tbody>${bal.map((v,i)=>`<tr><td>${ym(i+1)}</td><td>${yen(v)}</td></tr>`).join('')}</tbody></table></div></details>`;
+ ad(mode=='pay'&&r>0&&k>60?'soudan':'',`完済まで${dur(k)}。<b>利息をなくして、早く終わらせる方法もあります</b>`,'「任意整理」という方法です。自分が使えるかは、無料で聞けます。',$('s2'));
 }
 const saved=load();if(saved)$('budget').value=Number(saved.b).toLocaleString('ja-JP');
 $('rows').innerHTML=(saved?saved.d:EX).map(d=>row(...d)).join('');runMulti();runOne();

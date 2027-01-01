@@ -25,6 +25,10 @@
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "借り換えで利息はいくら減る？計算ツール", "description": "借入の合計・今の金利・毎月の返済額を入れるだけで、借り換えやおまとめで利息がいくら減り、完済が何か月早まるかの目安がわかる無料の計算ツールです。", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "カエセル編集部", "url": "https://kaeseru-app.github.io/about.html"}, "publisher": {"@type": "Organization", "name": "カエセル", "logo": {"@type": "ImageObject", "url": "https://kaeseru-app.github.io/img/icon-256.png"}}, "mainEntityOfPage": "https://kaeseru-app.github.io/keisan.html", "image": "https://kaeseru-app.github.io/img/eyecatch-keisan.jpg"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://kaeseru-app.github.io/"}, {"@type": "ListItem", "position": 2, "name": "利息を減らす", "item": "https://kaeseru-app.github.io/risoku/"}, {"@type": "ListItem", "position": 3, "name": "借り換えで利息はいくら減る？計算ツール", "item": "https://kaeseru-app.github.io/keisan.html"}]}</script>
+<style>
+.two{display:grid;gap:10px;margin:0 0 14px}.two>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}.two p{margin:0}.two .tl{font-size:13px;font-weight:700;color:var(--gt)}.two .tn{font-size:16px;font-weight:800;margin:2px 0 10px}.two .btn{width:100%;justify-content:center;background:#C4500A}.two .teln{margin-top:8px}.teln{font-size:13px;line-height:1.7;color:var(--sub);text-align:center;margin:8px 0 0}
+.adblk{scroll-margin-top:80px}.adn2{margin:10px 0 18px;font-size:13px}.adn2 p{margin:0}.adlead{font-size:17px;font-weight:800;line-height:1.6;margin:0 0 4px}.adlead b{color:var(--gt);display:inline-block}.adsub{font-size:14px;line-height:1.7;margin:0 0 10px;color:var(--sub)}.slot:not(:empty){margin-top:22px;padding-top:4px}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -50,12 +54,16 @@
 <div class="fields">
 <label>借入の合計<span class="inp"><input id="p" inputmode="numeric" value="3,200,000"><span>円</span></span></label>
 <label>毎月の返済額の合計<span class="inp"><input id="m" inputmode="numeric" value="100,000"><span>円</span></span></label>
-<label>今の金利（年）<small>いくつかある場合は、だいたいの平均</small><span class="inp"><input id="r1" inputmode="decimal" value="15"><span>%</span></span></label>
-<label>借り換え後の金利（年）<small id="hint">100万円以上なら、上限は15%</small><span class="inp"><input id="r2" inputmode="decimal" value="15"><span>%</span></span></label>
+<label>今の金利（年）<small>いくつかある場合は、だいたいの平均</small><span class="inp"><input id="r1" inputmode="decimal" value="18"><span>%</span></span></label>
+<label>借り換え後の金利（年）<small id="hint">100万円以上なら、上限は15%</small><span class="inp"><input id="r2" inputmode="decimal" value="14.5"><span>%</span></span></label>
 </div>
 <div id="out" data-clarity-mask="True"></div>
 <div class="bars" id="bars" data-clarity-mask="True"></div>
+<div class="slot" id="s1" data-clarity-mask="True"></div>
 </div>
+<template id="tSoudan"><div class="adblk"><p class="adlead"></p><p class="adsub"></p><div class="adnote"><p>無料の相談先（広告）</p></div><div class="two"><div><p class="tl">1社140万円まで・費用をおさえたい</p><p class="tn">アース司法書士事務所</p><a class="btn" href="https://h.accesstrade.net/sp/cc?rk=0100p36600p65j" rel="nofollow sponsored noopener" referrerpolicy="no-referrer-when-downgrade" target="_blank" data-aff="earth">▶ 無料相談はこちら</a><p class="teln">申し込むと、事務所から確認の電話が来ます。<br>電話に出ると、相談に進めます。</p></div><div><p class="tl">1社140万円をこえる・夜や土日に電話したい</p><p class="tn">シン・イストワール法律事務所（弁護士）</p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BIQIG+BNQM9E+4FR4+5YRHE" rel="nofollow sponsored noopener" target="_blank" data-aff="histoire">▶ 無料相談はこちら</a><img class="adpx" src="https://www13.a8.net/0.gif?a8mat=4BIQIG+BNQM9E+4FR4+5YRHE" width="1" height="1" alt=""></div></div><p class="muted">以前の「弁護士法人イストワール法律事務所」は、2022年12月に業務停止10か月の処分を受けています。いまのシン・イストワール法律事務所は、代表が別の弁護士です。</p></div></template>
+<template id="tLoan"><div class="adblk"><p class="adlead"></p><p class="adsub"></p><div class="adnote"><p>金利を下げてまとめるローン（広告）</p></div><div class="adc"><p class="adh"><span class="pr">PR</span>おまとめローン</p><b class="adn">デイリーキャッシング</b><p class="chips"><span>年8.5〜14.5%</span><span>50万〜600万円</span><span>全国対応</span></p><a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BIQIG+C4ER76+4WSG+614CX" rel="nofollow sponsored noopener" target="_blank" data-aff="daily-cashing">公式サイトで条件を見る</a><img class="adpx" src="https://www13.a8.net/0.gif?a8mat=4BIQIG+C4ER76+4WSG+614CX" width="1" height="1" alt=""></div><div class="muted adn2"><p>借りられるかと金利は、審査で決まります。</p><p>毎月の返済額を下げると、利息が増えることがあります。</p><p>カードの買い物のリボは、まとめられないことがあります。</p></div></div></template>
+
 <div class="muted" style="margin-top:14px"><p>毎月同じ額を返し、金利が変わらない場合の目安です。</p><p>実際の金利は審査で決まり、手数料などで変わることがあります。</p></div>
 <h2 class="r">計算のあとに</h2>
 <div class="lines"><p>利息が減るなら、借り換えやおまとめを考える価値があります。</p><p>申し込む前の注意点は、借り換えの考え方にまとめています。</p></div>
@@ -70,18 +78,25 @@ const num=s=>Number(String(s).replace(/[^0-9.]/g,''))||0;
 const yen=v=>Math.round(v).toLocaleString('ja-JP')+'円';
 function sim(p,rate,m){const r=rate/100/12;let b=p,i=0,n=0;while(b>0&&n<600){const it=b*r;if(m<=it)return null;i+=it;b=b+it-m;n++;}return {n,i};}
 function months(n){const y=Math.floor(n/12),k=n%12;return (y?y+'年':'')+(k?k+'か月':(y?'':'0か月'));}
+const AD={};
+function ad(kind,lead,sub,box){const k=box.id||'x';if(!kind){box.replaceChildren();return;}
+ const key=k+kind;if(!AD[key])AD[key]=$(kind==='loan'?'tLoan':'tSoudan').content.firstElementChild.cloneNode(true);
+ const n=AD[key];n.querySelector('.adlead').innerHTML=lead;n.querySelector('.adsub').textContent=sub;if(box.firstChild!==n)box.replaceChildren(n);}
 function run(){
  const p=num($('p').value),m=num($('m').value),r1=num($('r1').value),r2=num($('r2').value);
  $('hint').textContent=p>=1000000?'100万円以上なら、上限は15%':p>=100000?'10万〜100万円未満なら、上限は18%':'10万円未満なら、上限は20%';
  const out=$('out'),bars=$('bars');
- if(!p||!m){out.innerHTML='';bars.innerHTML='';return;}
+ const slot=$('s1');
+ if(!p||!m){out.innerHTML='';bars.innerHTML='';ad('','','',slot);return;}
  const a=sim(p,r1,m),b=sim(p,r2,m);
- if(!a){out.innerHTML='<div class="win no"><span>今の金利だと、毎月の返済額が利息より少なく、元本が減りません。返済額を見直すか、無料の窓口に相談してください。</span></div>';bars.innerHTML='';return;}
- if(!b){out.innerHTML='<div class="win no"><span>借り換え後の金利でも、返済額が利息より少なくなります。</span></div>';bars.innerHTML='';return;}
+ if(!a){out.innerHTML='<div class="win no"><span>今の金利だと、毎月の返済額が利息より少なく、元本が減りません。返済額を見直すか、無料の窓口に相談してください。</span></div>';bars.innerHTML='';ad('soudan','このままだと終わりません。<b>これからの利息をなくす方法があります</b>','「任意整理」という方法です。自分が使えるかは、無料で聞けます。',slot);return;}
+ if(!b){out.innerHTML='<div class="win no"><span>借り換え後の金利でも、返済額が利息より少なくなります。</span></div>';bars.innerHTML='';ad('soudan','このままだと終わりません。<b>これからの利息をなくす方法があります</b>','「任意整理」という方法です。自分が使えるかは、無料で聞けます。',slot);return;}
  const save=a.i-b.i,faster=a.n-b.n;
  out.innerHTML=`<div class="res"><div class="c"><small>今のまま</small><b class="r">${yen(a.i)}</b><span>利息の合計・完済まで${months(a.n)}</span></div><div class="c"><small>借り換え後</small><b class="r">${yen(b.i)}</b><span>利息の合計・完済まで${months(b.n)}</span></div></div>`+(save>0?`<div class="win"><small>減る利息</small><b class="r">${yen(save)}</b><span>${faster>0?months(faster)+'早く完済':'完済の時期は同じ'}</span></div>`:`<div class="win no"><span>この条件では、利息は減りません。</span></div>`);
  const mx=Math.max(a.i,b.i)||1;
  bars.innerHTML=`<div class="bar"><span>今のまま</span><i style="width:${a.i/mx*100}%"></i><span>${yen(a.i)}</span></div><div class="bar n"><span>借り換え後</span><i style="width:${b.i/mx*100}%"></i><span>${yen(b.i)}</span></div>`;
+ const c=r1>14.5&&p>=500000&&p<=6000000?sim(p,14.5,m):null,cs=c?a.i-c.i:0;
+ ad(cs>=10000?'loan':'',`年14.5%で借り換えられたら、利息が<b>約${cs>=10000?(Math.round(cs/1000)/10).toLocaleString('ja-JP')+'万円':yen(cs)}減ります</b>`,'毎月の返済額を変えずに返した場合です。',slot);
 }
 ['p','m','r1','r2'].forEach(id=>$(id).addEventListener('input',run));
 ['p','m'].forEach(id=>$(id).addEventListener('blur',()=>{const v=num($(id).value);if(v)$(id).value=v.toLocaleString('ja-JP');}));
